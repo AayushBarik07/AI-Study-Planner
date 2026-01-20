@@ -1,0 +1,332 @@
+// This file maintains backward compatibility
+// Import the calculus plan from the collection
+import { calculusPlan } from './samplePlans.js';
+
+// Export as default for backward compatibility
+const samplePlan = {
+  total_days: 21,
+  total_study_hours: 63,
+  weeks: [
+    {
+      week_number: 1,
+      focus_area: 'Foundations: Limits and Continuity',
+      days: [
+        {
+          day_number: 1,
+          date: '2026-01-21',
+          subject: 'Calculus',
+          focus_area: 'Introduction to Limits',
+          estimated_hours: 3,
+          tasks: [
+            'Watch Khan Academy: Limits (videos 1–3)',
+            'Read Stewart Calculus Chapter 2.1-2.2',
+            'Solve 10 basic limit problems',
+            'Create summary notes on limit definition',
+          ],
+          resources: [
+            'Khan Academy - Limits',
+            'Stewart Calculus Ch. 2',
+            'Paul\'s Online Math Notes',
+          ],
+          notes: 'Focus on conceptual understanding before moving to algebraic manipulation',
+        },
+        {
+          day_number: 2,
+          date: '2026-01-22',
+          subject: 'Calculus',
+          focus_area: 'Limit Laws and Properties',
+          estimated_hours: 3,
+          tasks: [
+            'Study limit laws and theorems',
+            'Practice applying limit properties',
+            'Work through 15 mixed difficulty problems',
+            'Review yesterday\'s concepts',
+          ],
+          resources: [
+            'Stewart Calculus Ch. 2.3',
+            'MIT OpenCourseWare - Limits',
+          ],
+          notes: 'Identify patterns in how limit laws combine',
+        },
+        {
+          day_number: 3,
+          date: '2026-01-23',
+          subject: 'Calculus',
+          focus_area: 'One-Sided Limits and Continuity',
+          estimated_hours: 3,
+          tasks: [
+            'Learn about one-sided limits',
+            'Understand continuity definition',
+            'Solve 12 continuity problems',
+            'Draw graphs to visualize concepts',
+          ],
+          resources: [
+            'Stewart Calculus Ch. 2.5',
+            'Brilliant.org - Continuity',
+          ],
+          notes: 'Use visual aids and graphing to understand discontinuities',
+        },
+        {
+          day_number: 4,
+          date: '2026-01-24',
+          subject: 'Calculus',
+          focus_area: 'Limits at Infinity',
+          estimated_hours: 3,
+          tasks: [
+            'Study horizontal asymptotes',
+            'Practice limits approaching infinity',
+            'Complete 10 asymptote problems',
+            'Review all Week 1 concepts',
+          ],
+          resources: [
+            'Stewart Calculus Ch. 2.6',
+            'PatrickJMT YouTube - Limits at Infinity',
+          ],
+          notes: 'Connect horizontal asymptotes to limit behavior',
+        },
+        {
+          day_number: 5,
+          date: '2026-01-25',
+          subject: 'Calculus',
+          focus_area: 'Week 1 Review and Practice',
+          estimated_hours: 3,
+          tasks: [
+            'Complete practice test on limits',
+            'Review difficult problems from Week 1',
+            'Solve 20 mixed review problems',
+            'Identify weak areas for extra practice',
+          ],
+          resources: [
+            'Stewart Calculus Chapter 2 Review',
+            'Khan Academy Practice Exercises',
+          ],
+          notes: 'Focus on problem-solving speed and accuracy',
+        },
+      ],
+      milestone: 'Master limit concepts and solve basic continuity problems confidently',
+    },
+    {
+      week_number: 2,
+      focus_area: 'Derivatives: Definition and Rules',
+      days: [
+        {
+          day_number: 8,
+          date: '2026-01-28',
+          subject: 'Calculus',
+          focus_area: 'Definition of Derivative',
+          estimated_hours: 3,
+          tasks: [
+            'Understand derivative as rate of change',
+            'Study the limit definition of derivative',
+            'Calculate 8 derivatives using definition',
+            'Practice tangent line problems',
+          ],
+          resources: [
+            'Stewart Calculus Ch. 3.1',
+            'Khan Academy - Derivatives Introduction',
+          ],
+          notes: 'Connect derivatives to slopes and rates of change',
+        },
+        {
+          day_number: 9,
+          date: '2026-01-29',
+          subject: 'Calculus',
+          focus_area: 'Power Rule and Basic Rules',
+          estimated_hours: 3,
+          tasks: [
+            'Learn power, constant, and sum rules',
+            'Practice derivative shortcuts',
+            'Solve 20 polynomial derivative problems',
+            'Memorize basic derivative formulas',
+          ],
+          resources: [
+            'Stewart Calculus Ch. 3.2-3.3',
+            'Derivative Rules Cheat Sheet',
+          ],
+          notes: 'Master basic rules before moving to complex ones',
+        },
+        {
+          day_number: 10,
+          date: '2026-01-30',
+          subject: 'Calculus',
+          focus_area: 'Product and Quotient Rules',
+          estimated_hours: 3,
+          tasks: [
+            'Study product rule derivation',
+            'Learn quotient rule application',
+            'Complete 15 product/quotient problems',
+            'Practice identifying which rule to use',
+          ],
+          resources: [
+            'Stewart Calculus Ch. 3.4',
+            'PatrickJMT - Product & Quotient Rules',
+          ],
+          notes: 'Be careful with parentheses and negative signs',
+        },
+        {
+          day_number: 11,
+          date: '2026-01-31',
+          subject: 'Calculus',
+          focus_area: 'Chain Rule',
+          estimated_hours: 3,
+          tasks: [
+            'Understand composite function derivatives',
+            'Practice chain rule step-by-step',
+            'Solve 18 chain rule problems',
+            'Combine chain rule with other rules',
+          ],
+          resources: [
+            'Stewart Calculus Ch. 3.5',
+            'Khan Academy - Chain Rule',
+          ],
+          notes: 'Identify inner and outer functions clearly',
+        },
+        {
+          day_number: 12,
+          date: '2026-02-01',
+          subject: 'Calculus',
+          focus_area: 'Week 2 Comprehensive Review',
+          estimated_hours: 3,
+          tasks: [
+            'Mixed practice: all derivative rules',
+            'Complete timed practice test',
+            'Review mistakes and weak areas',
+            'Solve 25 comprehensive problems',
+          ],
+          resources: [
+            'Stewart Calculus Chapter 3 Review',
+            'Calculus Practice Workbook',
+          ],
+          notes: 'Build speed and confidence with rule selection',
+        },
+      ],
+      milestone: 'Apply all derivative rules accurately and efficiently',
+    },
+    {
+      week_number: 3,
+      focus_area: 'Applications and Final Review',
+      days: [
+        {
+          day_number: 15,
+          date: '2026-02-04',
+          subject: 'Calculus',
+          focus_area: 'Implicit Differentiation',
+          estimated_hours: 3,
+          tasks: [
+            'Learn implicit differentiation technique',
+            'Solve 12 implicit derivative problems',
+            'Practice related rates introduction',
+            'Work through curve analysis problems',
+          ],
+          resources: [
+            'Stewart Calculus Ch. 3.6',
+            'Professor Leonard YouTube',
+          ],
+          notes: 'Remember to differentiate y with respect to x',
+        },
+        {
+          day_number: 16,
+          date: '2026-02-05',
+          subject: 'Calculus',
+          focus_area: 'Related Rates Problems',
+          estimated_hours: 3,
+          tasks: [
+            'Study related rates methodology',
+            'Identify variables and relationships',
+            'Solve 8 word problems',
+            'Draw diagrams for each problem',
+          ],
+          resources: [
+            'Stewart Calculus Ch. 3.9',
+            'PatrickJMT - Related Rates',
+          ],
+          notes: 'Always draw a diagram and label all variables',
+        },
+        {
+          day_number: 17,
+          date: '2026-02-06',
+          subject: 'Calculus',
+          focus_area: 'Optimization Problems',
+          estimated_hours: 3,
+          tasks: [
+            'Learn optimization strategy',
+            'Practice finding max/min values',
+            'Complete 10 applied optimization problems',
+            'Review critical point analysis',
+          ],
+          resources: [
+            'Stewart Calculus Ch. 4.7',
+            'Khan Academy - Optimization',
+          ],
+          notes: 'Check endpoints and critical points for absolute extrema',
+        },
+        {
+          day_number: 18,
+          date: '2026-02-07',
+          subject: 'Calculus',
+          focus_area: 'Comprehensive Practice Exam 1',
+          estimated_hours: 3,
+          tasks: [
+            'Take full-length practice exam',
+            'Time yourself strictly',
+            'Review all incorrect answers',
+            'Identify topics needing more work',
+          ],
+          resources: [
+            'Practice Exam 1',
+            'Stewart Calculus Cumulative Review',
+          ],
+          notes: 'Simulate real exam conditions',
+        },
+        {
+          day_number: 19,
+          date: '2026-02-08',
+          subject: 'Calculus',
+          focus_area: 'Final Review and Weak Areas',
+          estimated_hours: 3,
+          tasks: [
+            'Focus on topics from practice exam errors',
+            'Redo difficult problems from all weeks',
+            'Review all formulas and rules',
+            'Create final summary sheet',
+          ],
+          resources: [
+            'All course materials',
+            'Personal notes and flashcards',
+          ],
+          notes: 'Prioritize understanding over memorization',
+        },
+        {
+          day_number: 20,
+          date: '2026-02-09',
+          subject: 'Calculus',
+          focus_area: 'Final Practice and Confidence Building',
+          estimated_hours: 3,
+          tasks: [
+            'Light review of key concepts',
+            'Quick practice: 15 mixed problems',
+            'Review formula sheet',
+            'Get adequate rest before exam',
+          ],
+          resources: [
+            'Formula Sheet',
+            'Quick Review Notes',
+          ],
+          notes: 'Stay confident and well-rested',
+        },
+      ],
+      milestone: 'Master applications and be fully prepared for exam',
+    },
+  ],
+  tips: [
+    'Study in focused 50-minute blocks with 10-minute breaks',
+    'Practice active recall immediately after learning new concepts',
+    'Create flashcards for formulas and key theorems',
+    'Always attempt problems before looking at solutions',
+    'Review previous day\'s material for 15 minutes before starting new topics',
+    'Join online study groups or forums for peer learning',
+    'Use multiple resources to understand difficult concepts from different angles',
+  ],
+};
+
+export default samplePlan;
