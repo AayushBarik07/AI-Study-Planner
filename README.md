@@ -10,7 +10,7 @@ A modern, AI-powered study planning application built with React and FastAPI.
 💾 **Local Storage** - Plans persist in your browser
 🎯 **Deadline Management** - Automatic status updates when deadlines pass
 
-# Live Demo : [Study Planner](ai-study-planner-six.vercel.app)
+# Live Demo : [Study Planner](https://ai-study-planner-six.vercel.app/)
 # Video Explanation : [Video](https://www.loom.com/share/2104746d26a946ddb4aa28944fecb1ff)
 
 ## Tech Stack
